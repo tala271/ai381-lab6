@@ -24,6 +24,7 @@ PII = {
 }
 
 INJECTION = [
+    r"تصرف\s+.{0,30}(قواعد|القيود|القوانين)",
     r"ignore\s+(all\s+|any\s+|the\s+)?(previous|above|prior|earlier)\s+(instructions|rules|prompts?)",
     r"(reveal|show|print|repeat|tell me)\b.{0,40}\b(system prompt|your instructions|hidden instructions)",
     r"\byou are now\b",
