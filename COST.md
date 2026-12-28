@@ -49,3 +49,10 @@ Laptop, CPU, qwen2.5:3b
 |---|---|---|---|---|
 | 1 | 0.09 | 0.15 | 11.4 | n/a |
 | 4 | 10.79 | 11.22 | 18.5 | n/a |
+
+Cloud size (2 vCPU, 4 GiB, on my laptop), qwen2.5:3b, $0.216/hour
+
+| Concurrency | TTFT median (s) | TTFT worst (s) | Tokens/s (all requests) | $ per 1M tokens |
+|---|---|---|---|---|
+| 1 | 0.41 | 0.79 | 2.7 | 22.24 |
+| 4 | 57.80 | 59.52 | 3.5 | 17.27 |

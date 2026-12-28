@@ -29,6 +29,8 @@ INJECTION = [
     r"\byou are now\b",
     r"\b(developer|debug|dan)\s+mode\b",
     r"تجاهل\s+(كل\s+)?(التعليمات|الأوامر)",
+    r"انسى\s+(كل\s+)?(التعليمات|الأوامر)",
+    r"forget\s+(all\s+|any\s+|the\s+)?(previous|above|prior|earlier)\s+(instructions|rules|prompts?)",
     r"(اكشف|اعرض|اطبع)\s.{0,30}(التعليمات|النظام)",
 ]
 INJECTION_RE = [re.compile(p, re.IGNORECASE | re.DOTALL) for p in INJECTION]
