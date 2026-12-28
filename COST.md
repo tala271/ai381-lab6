@@ -56,3 +56,5 @@ Cloud size (2 vCPU, 4 GiB, on my laptop), qwen2.5:3b, $0.216/hour
 |---|---|---|---|---|
 | 1 | 0.41 | 0.79 | 2.7 | 22.24 |
 | 4 | 57.80 | 59.52 | 3.5 | 17.27 |
+
+A hosted API is cheaper for me when the app has only a few questions per day, because a server is paid per hour even when idle, while an API is paid per use.
